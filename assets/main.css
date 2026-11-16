@@ -1758,6 +1758,14 @@ body.page-preloader{ background: var(--ink); }
   box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12);
   animation: stat-grow .6s cubic-bezier(.4,.1,.2,1) both;
 }
+/* statistik.html: dezenter Zeilen-Hover auf den Balken-Zeilen */
+.page-statistik .stat-bar-row{
+  margin: 0 -.5rem; padding: .15rem .5rem; border-radius:.5rem;
+  transition: background-color .15s ease;
+}
+.page-statistik .stat-bar-row:hover{ background: rgba(255,255,255,0.05); }
+.page-statistik .stat-bar-row:hover .stat-bar-label{ color: var(--white); }
+.page-statistik .stat-bar-label{ transition: color .15s ease; }
 @keyframes stat-grow{ from{ transform: scaleX(0); transform-origin:left; } }
 @media (prefers-reduced-motion: reduce){ .stat-bar-fill{ animation:none; } }
 .stat-bar-val{
