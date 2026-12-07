@@ -76,6 +76,19 @@ body.page-jump{
 }
 .jump-lead{ color: var(--slate); font-size:1.05rem; margin:0; }
 
+/* Sortierleiste unter der Lead-Zeile (gleicher Look wie .jk-views im Kalender) */
+.jump-sort{ display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.4rem .75rem; margin-top:1rem; }
+.jump-sort-label{ font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color: rgba(166,166,166,.75); }
+.jump-sort-btns{ display:flex; gap:.25rem; padding:.2rem; border:1px solid var(--line); border-radius:.75rem; background: rgba(255,255,255,.02); }
+.jump-sort-btn{
+  border:1px solid transparent; background:none; color: var(--slate); cursor:pointer;
+  border-radius:.6rem; padding:.5rem .8rem; font: 600 .8rem/1 'Inter', sans-serif;
+  transition: background .2s ease, color .2s ease;
+}
+.jump-sort-btn:hover{ background: rgba(91,194,252,.12); color: var(--white); }
+.jump-sort-btn[aria-pressed="true"]{ background: linear-gradient(160deg, var(--cyan), var(--blue)); color:#06121f; }
+.jump-sort-btn:focus-visible{ outline:2px solid var(--cyan); outline-offset:2px; }
+
 /* Hero-Panels wie auf einseitensprung.at/cl/ (.hero-panel / .kicker-badge /
    .hero-lede), hier zentriert und mit Regenbogen- statt Cyan-Akzent */
 .jump-hero{ display:flex; flex-direction:column; align-items:center; gap:.75rem; margin-bottom:1.6rem; }
