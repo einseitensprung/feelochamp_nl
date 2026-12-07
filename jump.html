@@ -260,7 +260,7 @@
       });
     }
     /* Sortierung der Karten: nächstes Spiel (laufende zuerst, Runden ohne
-       künftige Termine ans Ende), Name (A–Z) oder Original-Reihenfolge.
+       künftige Termine ans Ende), Kürzel (A–Z, .jump-code) oder Original-Reihenfolge.
        Die Karten werden im DOM umgehängt (Tab-Reihenfolge und das
        Zentrieren der letzten Karte im 2er-Raster bleiben stimmig), aber nur,
        wenn sich die Reihenfolge wirklich ändert. Auswahl per localStorage. */
@@ -269,7 +269,7 @@
     var SORT_KEY = 'jumpSort', sortMode = 'orig';
     try { var savedSort = localStorage.getItem(SORT_KEY); if (/^(next|name|orig)$/.test(savedSort)) sortMode = savedSort; } catch (e) {}
     cards.forEach(function(card, i){ card._orig = i; card._sortTs = Infinity; });
-    function name(card){ return card.querySelector('.jump-name').textContent; }
+    function name(card){ return card.querySelector('.jump-code').textContent; }
     function applySort(){
       var sorted = cards.slice().sort(function(a, b){
         if (sortMode === 'next' && a._sortTs !== b._sortTs) return a._sortTs < b._sortTs ? -1 : 1;
