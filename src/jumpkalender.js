@@ -1,5 +1,5 @@
-// Datenquelle für jump_kalender.html: holt die Spieltermine aller acht
-// Tippbewerbe aus deren live kalender.asp (einseitensprung.at/{cl,el,nl,db,oel,zwa,pl,oec}/)
+// Datenquelle für jump_kalender.html: holt die Spieltermine aller neun
+// Tippbewerbe aus deren live kalender.asp (einseitensprung.at/{cl,el,nl,dbl,oel,zwa,pl,oec,euro28}/)
 // und schreibt sie als assets/jump-kalender-data.js (window.JUMP_KALENDER)
 // sowie als iCalendar-Feeds ics/alle.ics + ics/<runde>.ics (abonnierbar in
 // Google Calendar & Co.).
@@ -28,6 +28,7 @@ const ROUNDS = [
   { id: 'zwa', ko: false, name: '2. Liga' },
   { id: 'pl', ko: false, name: 'Premier League' },
   { id: 'oec', ko: false, name: 'ÖFB-Cup' },
+  { id: 'em', path: 'euro28', ko: false, name: 'EURO 2028' }, // EM-Quali unter /euro28/, Gruppenspiele im LIGA-Array
 ];
 const OUT = path.join(__dirname, '..', 'assets', 'jump-kalender-data.js');
 const ICS_DIR = path.join(__dirname, '..', 'ics');
@@ -86,7 +87,7 @@ function buildICS(name, events, generated) {
     const n = (seen.get(key) || 0) + 1;
     seen.set(key, n);
     const summary = `[${e.c.toUpperCase()}] ${e.title}${e.score ? ` (${e.score})` : ''}`;
-    const desc = `${r.name}${e.ko ? ' – K.o.-Runde' : ''}\nTipps: https://einseitensprung.at/${e.c}/`;
+    const desc = `${r.name}${e.ko ? ' – K.o.-Runde' : ''}\nTipps: https://einseitensprung.at/${r.path || r.id}/`;
     lines.push(
       'BEGIN:VEVENT',
       `UID:${key}${n > 1 ? '-' + n : ''}@einseitensprung.at`,
@@ -95,7 +96,7 @@ function buildICS(name, events, generated) {
       `DTEND;TZID=Europe/Vienna:${localStamp(e.d, e.t, MATCH_MINUTES)}`,
       `SUMMARY:${icsText(summary)}`,
       `DESCRIPTION:${icsText(desc)}`,
-      `URL:https://einseitensprung.at/${e.c}/`,
+      `URL:https://einseitensprung.at/${r.path || r.id}/`,
       `CATEGORIES:${icsText(r.name)}`,
       'TRANSP:TRANSPARENT',
       'END:VEVENT',

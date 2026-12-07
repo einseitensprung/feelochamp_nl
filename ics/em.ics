@@ -1,0 +1,2139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feelochamp//Jump-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feelochamp – EURO 2028
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:em-2026-09-23-armenien-irland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T180000
+DTEND;TZID=Europe/Vienna:20260923T200000
+SUMMARY:[EM] Armenien : Irland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-esp-fra-defe-nordmazedoni@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] ESP/FRA Defe : Nordmazedoni
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-liechtenstei-griechenland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] Liechtenstei : Griechenland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-ukraine-ungarn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] Ukraine : Ungarn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-lettland-schottland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] Lettland : Schottland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-schweiz-d-nemark@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] Schweiz : Dänemark
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-albanien-bosnien-und@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] Albanien : Bosnien und
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-23-finnland-italien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260923T204500
+DTEND;TZID=Europe/Vienna:20260923T224500
+SUMMARY:[EM] Finnland : Italien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-island-ned-por-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Island : NED/POR Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-moldawien-kroatien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Moldawien : Kroatien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-sterreich-gibraltar@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Österreich : Gibraltar
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-montenegro-nordirland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Montenegro : Nordirland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-bulgarien-slowenien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Bulgarien : Slowenien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-f-r-er-polen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Färöer : Polen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-tschechien-esp-fra-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] Tschechien : ESP/FRA Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-24-ned-por-defe-luxemburg@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260924T204500
+DTEND;TZID=Europe/Vienna:20260924T224500
+SUMMARY:[EM] NED/POR Defe : Luxemburg
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-san-marino-slowakei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T150000
+DTEND;TZID=Europe/Vienna:20260925T170000
+SUMMARY:[EM] San Marino : Slowakei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-georgien-bel-ger-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T180000
+DTEND;TZID=Europe/Vienna:20260925T200000
+SUMMARY:[EM] Georgien : BEL/GER Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-nor-eng-def-estland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T180000
+DTEND;TZID=Europe/Vienna:20260925T200000
+SUMMARY:[EM] NOR /ENG Def : Estland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-schweden-nor-eng-win@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T180000
+DTEND;TZID=Europe/Vienna:20260925T200000
+SUMMARY:[EM] Schweden : NOR /ENG Win
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-t-rkei-bel-ger-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T204500
+DTEND;TZID=Europe/Vienna:20260925T224500
+SUMMARY:[EM] Türkei : BEL/GER Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-serbien-israel@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T204500
+DTEND;TZID=Europe/Vienna:20260925T224500
+SUMMARY:[EM] Serbien : Israel
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-wei-russland-rum-nien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T204500
+DTEND;TZID=Europe/Vienna:20260925T224500
+SUMMARY:[EM] Weißrussland : Rumänien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-25-zypern-wales@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260925T204500
+DTEND;TZID=Europe/Vienna:20260925T224500
+SUMMARY:[EM] Zypern : Wales
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-kasachstan-ukraine@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T150000
+DTEND;TZID=Europe/Vienna:20260926T170000
+SUMMARY:[EM] Kasachstan : Ukraine
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-bosnien-und-finnland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T180000
+DTEND;TZID=Europe/Vienna:20260926T200000
+SUMMARY:[EM] Bosnien und : Finnland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-andorra-albanien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T180000
+DTEND;TZID=Europe/Vienna:20260926T200000
+SUMMARY:[EM] Andorra : Albanien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-esp-fra-defe-armenien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T204500
+DTEND;TZID=Europe/Vienna:20260926T224500
+SUMMARY:[EM] ESP/FRA Defe : Armenien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-irland-nordmazedoni@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T204500
+DTEND;TZID=Europe/Vienna:20260926T224500
+SUMMARY:[EM] Irland : Nordmazedoni
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-ungarn-liechtenstei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T204500
+DTEND;TZID=Europe/Vienna:20260926T224500
+SUMMARY:[EM] Ungarn : Liechtenstei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-d-nemark-lettland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T204500
+DTEND;TZID=Europe/Vienna:20260926T224500
+SUMMARY:[EM] Dänemark : Lettland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-26-malta-schweiz@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260926T204500
+DTEND;TZID=Europe/Vienna:20260926T224500
+SUMMARY:[EM] Malta : Schweiz
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-ned-por-winn-bulgarien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] NED/POR Winn : Bulgarien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-kosovo-moldawien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Kosovo : Moldawien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-kroatien-sterreich@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Kroatien : Österreich
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-litauen-ned-por-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Litauen : NED/POR Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-island-slowenien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Island : Slowenien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-polen-tschechien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Polen : Tschechien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-f-r-er-esp-fra-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Färöer : ESP/FRA Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-27-luxemburg-montenegro@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260927T204500
+DTEND;TZID=Europe/Vienna:20260927T224500
+SUMMARY:[EM] Luxemburg : Montenegro
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-georgien-wales@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T180000
+DTEND;TZID=Europe/Vienna:20260928T200000
+SUMMARY:[EM] Georgien : Wales
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-aserbaidscha-t-rkei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T180000
+DTEND;TZID=Europe/Vienna:20260928T200000
+SUMMARY:[EM] Aserbaidscha : Türkei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-bel-ger-winn-zypern@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T204500
+DTEND;TZID=Europe/Vienna:20260928T224500
+SUMMARY:[EM] BEL/GER Winn : Zypern
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-israel-estland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T204500
+DTEND;TZID=Europe/Vienna:20260928T224500
+SUMMARY:[EM] Israel : Estland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-serbien-nor-eng-def@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T204500
+DTEND;TZID=Europe/Vienna:20260928T224500
+SUMMARY:[EM] Serbien : NOR /ENG Def
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-nor-eng-win-rum-nien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T204500
+DTEND;TZID=Europe/Vienna:20260928T224500
+SUMMARY:[EM] NOR /ENG Win : Rumänien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-schweden-wei-russland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T204500
+DTEND;TZID=Europe/Vienna:20260928T224500
+SUMMARY:[EM] Schweden : Weißrussland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-28-bel-ger-defe-san-marino@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260928T204500
+DTEND;TZID=Europe/Vienna:20260928T224500
+SUMMARY:[EM] BEL/GER Defe : San Marino
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-irland-esp-fra-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Irland : ESP/FRA Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-griechenland-ungarn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Griechenland : Ungarn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-liechtenstei-kasachstan@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Liechtenstei : Kasachstan
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-lettland-schweiz@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Lettland : Schweiz
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-finnland-albanien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Finnland : Albanien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-italien-bosnien-und@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Italien : Bosnien und
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-schottland-d-nemark@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Schottland : Dänemark
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-09-30-nordmazedoni-armenien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20260930T204500
+DTEND;TZID=Europe/Vienna:20260930T224500
+SUMMARY:[EM] Nordmazedoni : Armenien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-slowenien-ned-por-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] Slowenien : NED/POR Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-gibraltar-moldawien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] Gibraltar : Moldawien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-kroatien-kosovo@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] Kroatien : Kosovo
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-litauen-luxemburg@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] Litauen : Luxemburg
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-bulgarien-island@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] Bulgarien : Island
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-esp-fra-winn-polen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] ESP/FRA Winn : Polen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-tschechien-f-r-er@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] Tschechien : Färöer
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-01-ned-por-defe-nordirland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261001T204500
+DTEND;TZID=Europe/Vienna:20261001T224500
+SUMMARY:[EM] NED/POR Defe : Nordirland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-zypern-georgien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T150000
+DTEND;TZID=Europe/Vienna:20261002T170000
+SUMMARY:[EM] Zypern : Georgien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-nor-eng-def-israel@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T180000
+DTEND;TZID=Europe/Vienna:20261002T200000
+SUMMARY:[EM] NOR /ENG Def : Israel
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-nor-eng-win-wei-russland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T180000
+DTEND;TZID=Europe/Vienna:20261002T200000
+SUMMARY:[EM] NOR /ENG Win : Weißrussland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-slowakei-bel-ger-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T204500
+DTEND;TZID=Europe/Vienna:20261002T224500
+SUMMARY:[EM] Slowakei : BEL/GER Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-estland-serbien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T204500
+DTEND;TZID=Europe/Vienna:20261002T224500
+SUMMARY:[EM] Estland : Serbien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-rum-nien-schweden@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T204500
+DTEND;TZID=Europe/Vienna:20261002T224500
+SUMMARY:[EM] Rumänien : Schweden
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-wales-bel-ger-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T204500
+DTEND;TZID=Europe/Vienna:20261002T224500
+SUMMARY:[EM] Wales : BEL/GER Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-02-san-marino-aserbaidscha@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261002T204500
+DTEND;TZID=Europe/Vienna:20261002T224500
+SUMMARY:[EM] San Marino : Aserbaidscha
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-kasachstan-griechenland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T150000
+DTEND;TZID=Europe/Vienna:20261003T170000
+SUMMARY:[EM] Kasachstan : Griechenland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-bosnien-und-andorra@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T180000
+DTEND;TZID=Europe/Vienna:20261003T200000
+SUMMARY:[EM] Bosnien und : Andorra
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-armenien-esp-fra-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T180000
+DTEND;TZID=Europe/Vienna:20261003T200000
+SUMMARY:[EM] Armenien : ESP/FRA Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-nordmazedoni-irland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T204500
+DTEND;TZID=Europe/Vienna:20261003T224500
+SUMMARY:[EM] Nordmazedoni : Irland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-ungarn-ukraine@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T204500
+DTEND;TZID=Europe/Vienna:20261003T224500
+SUMMARY:[EM] Ungarn : Ukraine
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-d-nemark-malta@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T204500
+DTEND;TZID=Europe/Vienna:20261003T224500
+SUMMARY:[EM] Dänemark : Malta
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-schweiz-schottland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T204500
+DTEND;TZID=Europe/Vienna:20261003T224500
+SUMMARY:[EM] Schweiz : Schottland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-03-albanien-italien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261003T204500
+DTEND;TZID=Europe/Vienna:20261003T224500
+SUMMARY:[EM] Albanien : Italien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-slowenien-bulgarien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] Slowenien : Bulgarien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-kosovo-gibraltar@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] Kosovo : Gibraltar
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-sterreich-kroatien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] Österreich : Kroatien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-montenegro-ned-por-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] Montenegro : NED/POR Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-ned-por-winn-island@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] NED/POR Winn : Island
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-esp-fra-winn-tschechien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] ESP/FRA Winn : Tschechien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-polen-f-r-er@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] Polen : Färöer
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-04-nordirland-litauen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261004T204500
+DTEND;TZID=Europe/Vienna:20261004T224500
+SUMMARY:[EM] Nordirland : Litauen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-aserbaidscha-slowakei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T180000
+DTEND;TZID=Europe/Vienna:20261005T200000
+SUMMARY:[EM] Aserbaidscha : Slowakei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-bel-ger-defe-t-rkei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] BEL/GER Defe : Türkei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-estland-nor-eng-def@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] Estland : NOR /ENG Def
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-israel-serbien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] Israel : Serbien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-wei-russland-schweden@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] Weißrussland : Schweden
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-rum-nien-nor-eng-win@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] Rumänien : NOR /ENG Win
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-bel-ger-winn-georgien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] BEL/GER Winn : Georgien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-10-05-wales-zypern@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261005T204500
+DTEND;TZID=Europe/Vienna:20261005T224500
+SUMMARY:[EM] Wales : Zypern
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-t-rkei-san-marino@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T180000
+DTEND;TZID=Europe/Vienna:20261111T200000
+SUMMARY:[EM] Türkei : San Marino
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-israel-nor-eng-def@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] Israel : NOR /ENG Def
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-serbien-estland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] Serbien : Estland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-wei-russland-nor-eng-win@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] Weißrussland : NOR /ENG Win
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-gibraltar-kroatien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] Gibraltar : Kroatien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-moldawien-sterreich@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] Moldawien : Österreich
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-schweden-rum-nien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] Schweden : Rumänien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-11-bel-ger-defe-aserbaidscha@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261111T204500
+DTEND;TZID=Europe/Vienna:20261111T224500
+SUMMARY:[EM] BEL/GER Defe : Aserbaidscha
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-armenien-nordmazedoni@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T180000
+DTEND;TZID=Europe/Vienna:20261112T200000
+SUMMARY:[EM] Armenien : Nordmazedoni
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-georgien-zypern@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T180000
+DTEND;TZID=Europe/Vienna:20261112T200000
+SUMMARY:[EM] Georgien : Zypern
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-lettland-d-nemark@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T180000
+DTEND;TZID=Europe/Vienna:20261112T200000
+SUMMARY:[EM] Lettland : Dänemark
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-esp-fra-defe-irland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T204500
+DTEND;TZID=Europe/Vienna:20261112T224500
+SUMMARY:[EM] ESP/FRA Defe : Irland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-schottland-malta@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T204500
+DTEND;TZID=Europe/Vienna:20261112T224500
+SUMMARY:[EM] Schottland : Malta
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-ukraine-liechtenstei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T204500
+DTEND;TZID=Europe/Vienna:20261112T224500
+SUMMARY:[EM] Ukraine : Liechtenstei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-bel-ger-winn-wales@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T204500
+DTEND;TZID=Europe/Vienna:20261112T224500
+SUMMARY:[EM] BEL/GER Winn : Wales
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-12-ungarn-kasachstan@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261112T204500
+DTEND;TZID=Europe/Vienna:20261112T224500
+SUMMARY:[EM] Ungarn : Kasachstan
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-litauen-montenegro@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T150000
+DTEND;TZID=Europe/Vienna:20261113T170000
+SUMMARY:[EM] Litauen : Montenegro
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-f-r-er-tschechien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T180000
+DTEND;TZID=Europe/Vienna:20261113T200000
+SUMMARY:[EM] Färöer : Tschechien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-island-bulgarien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T180000
+DTEND;TZID=Europe/Vienna:20261113T200000
+SUMMARY:[EM] Island : Bulgarien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-finnland-bosnien-und@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T180000
+DTEND;TZID=Europe/Vienna:20261113T200000
+SUMMARY:[EM] Finnland : Bosnien und
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-italien-andorra@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T204500
+DTEND;TZID=Europe/Vienna:20261113T224500
+SUMMARY:[EM] Italien : Andorra
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-polen-esp-fra-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T204500
+DTEND;TZID=Europe/Vienna:20261113T224500
+SUMMARY:[EM] Polen : ESP/FRA Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-ned-por-winn-slowenien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T204500
+DTEND;TZID=Europe/Vienna:20261113T224500
+SUMMARY:[EM] NED/POR Winn : Slowenien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-13-luxemburg-ned-por-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261113T204500
+DTEND;TZID=Europe/Vienna:20261113T224500
+SUMMARY:[EM] Luxemburg : NED/POR Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-kroatien-moldawien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T150000
+DTEND;TZID=Europe/Vienna:20261114T170000
+SUMMARY:[EM] Kroatien : Moldawien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-sterreich-kosovo@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T150000
+DTEND;TZID=Europe/Vienna:20261114T170000
+SUMMARY:[EM] Österreich : Kosovo
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-estland-israel@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T180000
+DTEND;TZID=Europe/Vienna:20261114T200000
+SUMMARY:[EM] Estland : Israel
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-nor-eng-def-serbien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T180000
+DTEND;TZID=Europe/Vienna:20261114T200000
+SUMMARY:[EM] NOR /ENG Def : Serbien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-nor-eng-win-schweden@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T180000
+DTEND;TZID=Europe/Vienna:20261114T200000
+SUMMARY:[EM] NOR /ENG Win : Schweden
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-rum-nien-wei-russland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T180000
+DTEND;TZID=Europe/Vienna:20261114T200000
+SUMMARY:[EM] Rumänien : Weißrussland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-san-marino-bel-ger-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T204500
+DTEND;TZID=Europe/Vienna:20261114T224500
+SUMMARY:[EM] San Marino : BEL/GER Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-14-slowakei-t-rkei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261114T204500
+DTEND;TZID=Europe/Vienna:20261114T224500
+SUMMARY:[EM] Slowakei : Türkei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-wales-georgien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Wales : Georgien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-malta-lettland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Malta : Lettland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-d-nemark-schweiz@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Dänemark : Schweiz
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-griechenland-ukraine@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Griechenland : Ukraine
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-zypern-bel-ger-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Zypern : BEL/GER Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-irland-armenien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Irland : Armenien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-nordmazedoni-esp-fra-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Nordmazedoni : ESP/FRA Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-15-liechtenstei-ungarn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261115T204500
+DTEND;TZID=Europe/Vienna:20261115T224500
+SUMMARY:[EM] Liechtenstei : Ungarn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-bosnien-und-albanien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] Bosnien und : Albanien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-tschechien-polen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] Tschechien : Polen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-esp-fra-winn-f-r-er@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] ESP/FRA Winn : Färöer
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-bulgarien-ned-por-winn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] Bulgarien : NED/POR Winn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-slowenien-island@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] Slowenien : Island
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-nordirland-luxemburg@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] Nordirland : Luxemburg
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-ned-por-defe-litauen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] NED/POR Defe : Litauen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2026-11-16-andorra-finnland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20261116T204500
+DTEND;TZID=Europe/Vienna:20261116T224500
+SUMMARY:[EM] Andorra : Finnland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-t-rkei-slowakei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T180000
+DTEND;TZID=Europe/Vienna:20270326T200000
+SUMMARY:[EM] Türkei : Slowakei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-aserbaidscha-san-marino@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T180000
+DTEND;TZID=Europe/Vienna:20270326T200000
+SUMMARY:[EM] Aserbaidscha : San Marino
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-moldawien-gibraltar@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Moldawien : Gibraltar
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-luxemburg-litauen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Luxemburg : Litauen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-nordirland-montenegro@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Nordirland : Montenegro
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-griechenland-kasachstan@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Griechenland : Kasachstan
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-liechtenstei-ukraine@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Liechtenstei : Ukraine
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-malta-schottland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Malta : Schottland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-schweiz-lettland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Schweiz : Lettland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-albanien-finnland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Albanien : Finnland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-andorra-italien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Andorra : Italien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-26-kosovo-sterreich@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270326T204500
+DTEND;TZID=Europe/Vienna:20270326T224500
+SUMMARY:[EM] Kosovo : Österreich
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-kasachstan-liechtenstei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T160000
+DTEND;TZID=Europe/Vienna:20270329T180000
+SUMMARY:[EM] Kasachstan : Liechtenstei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-litauen-nordirland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T180000
+DTEND;TZID=Europe/Vienna:20270329T200000
+SUMMARY:[EM] Litauen : Nordirland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-gibraltar-kosovo@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Gibraltar : Kosovo
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-montenegro-luxemburg@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Montenegro : Luxemburg
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-ukraine-griechenland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Ukraine : Griechenland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-san-marino-t-rkei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] San Marino : Türkei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-slowakei-aserbaidscha@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Slowakei : Aserbaidscha
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-schottland-lettland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Schottland : Lettland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-schweiz-malta@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Schweiz : Malta
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-albanien-andorra@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Albanien : Andorra
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-italien-finnland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Italien : Finnland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-03-29-sterreich-moldawien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270329T204500
+DTEND;TZID=Europe/Vienna:20270329T224500
+SUMMARY:[EM] Österreich : Moldawien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-11-kasachstan-ungarn@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270611T160000
+DTEND;TZID=Europe/Vienna:20270611T180000
+SUMMARY:[EM] Kasachstan : Ungarn
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-11-malta-d-nemark@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270611T204500
+DTEND;TZID=Europe/Vienna:20270611T224500
+SUMMARY:[EM] Malta : Dänemark
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-11-schottland-schweiz@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270611T204500
+DTEND;TZID=Europe/Vienna:20270611T224500
+SUMMARY:[EM] Schottland : Schweiz
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-11-bosnien-und-italien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270611T204500
+DTEND;TZID=Europe/Vienna:20270611T224500
+SUMMARY:[EM] Bosnien und : Italien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-11-finnland-andorra@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270611T204500
+DTEND;TZID=Europe/Vienna:20270611T224500
+SUMMARY:[EM] Finnland : Andorra
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-11-griechenland-liechtenstei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270611T204500
+DTEND;TZID=Europe/Vienna:20270611T224500
+SUMMARY:[EM] Griechenland : Liechtenstei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-12-luxemburg-nordirland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270612T150000
+DTEND;TZID=Europe/Vienna:20270612T170000
+SUMMARY:[EM] Luxemburg : Nordirland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-12-aserbaidscha-bel-ger-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270612T180000
+DTEND;TZID=Europe/Vienna:20270612T200000
+SUMMARY:[EM] Aserbaidscha : BEL/GER Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-12-kosovo-kroatien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270612T204500
+DTEND;TZID=Europe/Vienna:20270612T224500
+SUMMARY:[EM] Kosovo : Kroatien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-12-ned-por-defe-montenegro@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270612T204500
+DTEND;TZID=Europe/Vienna:20270612T224500
+SUMMARY:[EM] NED/POR Defe : Montenegro
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-12-slowakei-san-marino@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270612T204500
+DTEND;TZID=Europe/Vienna:20270612T224500
+SUMMARY:[EM] Slowakei : San Marino
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-12-gibraltar-sterreich@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270612T204500
+DTEND;TZID=Europe/Vienna:20270612T224500
+SUMMARY:[EM] Gibraltar : Österreich
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-14-italien-albanien@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270614T204500
+DTEND;TZID=Europe/Vienna:20270614T224500
+SUMMARY:[EM] Italien : Albanien
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-14-andorra-bosnien-und@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270614T204500
+DTEND;TZID=Europe/Vienna:20270614T224500
+SUMMARY:[EM] Andorra : Bosnien und
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-14-lettland-malta@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270614T204500
+DTEND;TZID=Europe/Vienna:20270614T224500
+SUMMARY:[EM] Lettland : Malta
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-14-d-nemark-schottland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270614T204500
+DTEND;TZID=Europe/Vienna:20270614T224500
+SUMMARY:[EM] Dänemark : Schottland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-14-ungarn-griechenland@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270614T204500
+DTEND;TZID=Europe/Vienna:20270614T224500
+SUMMARY:[EM] Ungarn : Griechenland
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-14-ukraine-kasachstan@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270614T204500
+DTEND;TZID=Europe/Vienna:20270614T224500
+SUMMARY:[EM] Ukraine : Kasachstan
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-15-moldawien-kosovo@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270615T204500
+DTEND;TZID=Europe/Vienna:20270615T224500
+SUMMARY:[EM] Moldawien : Kosovo
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-15-montenegro-litauen@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270615T204500
+DTEND;TZID=Europe/Vienna:20270615T224500
+SUMMARY:[EM] Montenegro : Litauen
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-15-nordirland-ned-por-defe@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270615T204500
+DTEND;TZID=Europe/Vienna:20270615T224500
+SUMMARY:[EM] Nordirland : NED/POR Defe
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-15-bel-ger-defe-slowakei@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270615T204500
+DTEND;TZID=Europe/Vienna:20270615T224500
+SUMMARY:[EM] BEL/GER Defe : Slowakei
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-15-t-rkei-aserbaidscha@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270615T204500
+DTEND;TZID=Europe/Vienna:20270615T224500
+SUMMARY:[EM] Türkei : Aserbaidscha
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:em-2027-06-15-kroatien-gibraltar@einseitensprung.at
+DTSTAMP:20261207T184326Z
+DTSTART;TZID=Europe/Vienna:20270615T204500
+DTEND;TZID=Europe/Vienna:20270615T224500
+SUMMARY:[EM] Kroatien : Gibraltar
+DESCRIPTION:EURO 2028\nTipps: https://einseitensprung.at/euro28/
+URL:https://einseitensprung.at/euro28/
+CATEGORIES:EURO 2028
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
