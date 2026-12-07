@@ -135,8 +135,9 @@ function decode(s) {
 }
 
 function ligaISO(dm) {
-  const [d, mo] = dm.split('.').filter(Boolean).map(Number);
-  const y = mo <= 6 ? 2027 : 2026;
+  // "dd.mm.yyyy" (z. B. /euro28/) -> Jahr übernehmen; nur "dd.mm." -> Saison 2026/27 annehmen
+  const [d, mo, yy] = dm.split('.').filter(Boolean).map(Number);
+  const y = yy || (mo <= 6 ? 2027 : 2026);
   return `${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
 }
 
